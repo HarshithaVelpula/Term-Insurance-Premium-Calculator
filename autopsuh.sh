@@ -1,5 +1,5 @@
 #!/bin/bash
-cd "$(Term-Insurance-Premium-Calculator "$0")" || exit
+cd "$(dirname "$0")" || exit
 
 while true; do
   # commit only if files changed
